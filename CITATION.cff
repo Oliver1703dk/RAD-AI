@@ -1,0 +1,46 @@
+cff-version: 1.2.0
+message: If you use this software, please cite the paper below.
+title: 'RAD-AI: Rethinking Architecture Documentation for AI-Augmented Ecosystems'
+type: software
+authors:
+- family-names: Larsen
+  given-names: Oliver Aleksander
+  orcid: https://orcid.org/0009-0003-6944-2560
+- family-names: Moghaddam
+  given-names: Mahyar T.
+  orcid: https://orcid.org/0000-0001-5028-7546
+repository-code: https://github.com/Oliver1703dk/RAD-AI
+license: MIT
+keywords:
+- software architecture
+- architecture documentation
+- AI-augmented systems
+- arc42
+- C4 model
+- EU AI Act
+- machine learning
+- architecture decision records
+- ecosystems
+url: https://oalarsen.com/papers/rad-ai/
+preferred-citation:
+  type: conference-paper
+  title: 'RAD-AI: Rethinking Architecture Documentation for AI-Augmented Ecosystems'
+  authors:
+  - family-names: Larsen
+    given-names: Oliver Aleksander
+    orcid: https://orcid.org/0009-0003-6944-2560
+  - family-names: Moghaddam
+    given-names: Mahyar T.
+    orcid: https://orcid.org/0000-0001-5028-7546
+  year: 2026
+  collection-title: 2026 IEEE 23rd International Conference on Software Architecture Companion (ICSA-C)
+  publisher:
+    name: IEEE
+  start: 229
+  end: 236
+  doi: 10.1109/icsa-c68850.2026.00054
+  url: https://oalarsen.com/papers/rad-ai/
+  identifiers:
+  - type: url
+    value: https://arxiv.org/abs/2603.28735
+    description: arXiv
